@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Assignment Pages</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* স্ক্রিন ডিজাইন */
+        body {
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Merriweather', serif; /* ইংরেজি লেখার জন্য অফিশিয়াল ফন্ট */
+            color: #1a1a1a;
+        }
+
+        .bn-font {
+            font-family: 'Hind Siliguri', sans-serif; /* বাংলা লেখার জন্য সুন্দর ফন্ট */
+            font-size: 1.15em;
+        }
+
+        /* ডাউনলোড বাটন ডিজাইন */
+        .download-btn {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            font-family: Arial, sans-serif;
+        }
+
+        .download-btn:hover {
+            background-color: #1a252f;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        /* A4 পেজ ডিজাইন */
+        .page {
+            background-color: white;
+            width: 210mm;
+            min-height: 297mm;
+            padding: 2.54cm 3cm; /* স্কুলের খাতায় যেমন মার্জিন থাকে */
+            margin-bottom: 30px;
+            box-sizing: border-box;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            line-height: 1.8;
+            font-size: 15px;
+            position: relative;
+        }
+
+        h2 {
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            font-size: 18px;
+            margin-top: 40px;
+            color: #2c3e50;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 5px;
+        }
+
+        .bold {
+            font-weight: 700;
+        }
+
+        /* প্রিন্ট বা PDF সেভ করার সময় যা ঘটবে */
+        @media print {
+            body {
+                background-color: white;
+                margin: 0;
+                padding: 0;
+                display: block;
+            }
+            .download-btn {
+                display: none; /* প্রিন্টে বাটন দেখা যাবে না */
+            }
+            .page {
+                margin: 0;
+                padding: 2.54cm 3cm;
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+                page-break-after: always; /* প্রতিটি পেজ আলাদা হয়ে যাবে */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <button class="download-btn" onclick="window.print()">📥 Download as PDF</button>
+
+    <div class="page">
+        <h2>C.T Marks Distribution</h2>
+        <p><span class="bold">Subject:</span> The Grammar Tree</p>
+        <ul style="list-style-type: square; padding-left: 20px;">
+            <li><span class="bold">Grammar Part - 10</span>
+                <ul style="list-style-type: circle; margin-top: 10px;">
+                    <li>Kinds of Noun</li>
+                    <li>Pg 8: (1-10)</li>
+                    <li>Pg 9: (1-15)</li>
+                    <li>Pg 11: (1-20)</li>
+                </ul>
+            </li>
+            <br>
+            <li><span class="bold">Application - 10</span></li>
+        </ul>
+        <br>
+        <p style="font-size: 1.2em;"><span class="bold">Total Marks --- 20</span></p>
+    </div>
+
+    <div class="page">
+        <p>March 28, 2026</p>
+        <p>To<br>The Principal<br>BIAM Laboratory School</p>
+        <br>
+        <p><span class="bold">Subject: Application for leave of absence.</span></p>
+        <br>
+        <p>Sir,</p>
+        <p style="text-align: justify;">With due respect, I beg to state that I am a regular student of class IV of your school. Suddenly I was attacked with cold and fever. I could not attend school from the 20th of March to the 24th of March instant.</p>
+        <p style="text-align: justify;">I, therefore, pray and hope that you would be kind enough to grant me a leave of absence for those five days only and oblige thereby.</p>
+        <br>
+        <p>Yours obediently,</p>
+        <p><span class="bold">Name:</span> -------<br>
+        <span class="bold">Roll No:</span> ----<br>
+        <span class="bold">Class:</span> IV</p>
+    </div>
+
+    <div class="page bn-font">
+        <p>২৮ মার্চ, ২০২৬</p>
+        <p>বরাবর,<br>প্রধান শিক্ষক<br>বিয়াম ল্যাবরেটরি স্কুল</p>
+        <br>
+        <p><span class="bold">বিষয়: অনুপস্থিতির জন্য ছুটির আবেদন।</span></p>
+        <br>
+        <p>স্যার,</p>
+        <p style="text-align: justify;">সবিনয় নিবেদন এই যে, আমি আপনার বিদ্যালয়ের চতুর্থ শ্রেণীর একজন নিয়মিত ছাত্র। হঠাৎ করে আমি ঠান্ডা ও জ্বরে আক্রান্ত হই। আমি গত ২০শে মার্চ থেকে ২৪শে মার্চ পর্যন্ত বিদ্যালয়ে উপস্থিত হতে পারিনি।</p>
+        <p style="text-align: justify;">তাই, আমি আপনার কাছে বিনীত আবেদন করছি যে, আমাকে উক্ত পাঁচ দিনের জন্য অনুপস্থিতির ছুটি মঞ্জুর করে বাধিত করবেন।</p>
+        <br>
+        <p>আপনার একান্ত অনুগত,</p>
+        <p><span class="bold">নাম:</span> -------<br>
+        <span class="bold">রোল নং:</span> ----<br>
+        <span class="bold">শ্রেণী:</span> চতুর্থ</p>
+    </div>
+
+    <div class="page">
+        <h2>Holidays Homework</h2>
+        
+        <h3>My Family</h3>
+        <p style="text-align: justify;">A family is a fundamental social unit, usually consisting of two or more people related by blood, marriage, or adoption. There are five members in my family. They are my parents, my elder sister, younger brother, and me. My father is a doctor/teacher. My mother is a housewife. She takes care of us very much. She always helps us with our studies. Also, she cooks very delicious dishes for us. During holidays, my father takes us to many places of interest. My parents are very pious. They always advise us to be honest. I love my family very much and I am proud to be a member of this family.</p>
+        
+        <h3>My Classroom</h3>
+        <p style="text-align: justify;">A classroom is a remarkable place. It is a place where we get knowledge. My classroom is very airy and spacious. It has one door and three windows. It has twelve high benches and twelve low benches in it. There is also a white board on the wall. There are four fans in it. It is a very beautiful classroom. I like my classroom very much. Every student should keep the classroom clean and tidy.</p>
+        
+        <h3>Daily Routine</h3>
+        <p style="text-align: justify;">I am a student of class IV. My name is -----. I wake up at 7:00 a.m. everyday and get ready for school. I have breakfast with my family. Then, I go to school and learn new things. At school, I study English, Math, Science, and other subjects. In the afternoon, I come home and do my homework. After that, I help my family with small chores. In the evening, I like to read books or watch TV. I usually take my dinner at 10:00 p.m. Then I go to bed.</p>
+    </div>
+
+</body>
+</html>
